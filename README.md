@@ -536,7 +536,7 @@ High-speed frames, compressive cameras, and photon-counting arrays occupy differ
 # Books
 
 - S.-C. Liu, T. Delbruck, G. Indiveri, A. Whatley, and R. Douglas, [Event-Based Neuromorphic Systems](https://www.wiley-vch.de/en/areas-interest/engineering/event-based-neuromorphic-systems-978-0-470-01849-1), Wiley, 2015.
-- D. J. Brady, [Computational Optical Imaging](https://doi.org/10.1117/3.100351), SPIE, 2025. Background on optical measurement design and computational reconstruction.
+- D. J. Brady, [Computational Optical Imaging](https://doi.org/10.1117/3.100351), SPIE, 2025. Background on optical measurement design and computational reconstruction. See Chapter 11 (Design Examples), which includes a section on event capture.
 
 [Back to Top](#toc)
 
